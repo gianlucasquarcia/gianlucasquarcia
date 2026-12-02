@@ -67,10 +67,10 @@
   </tr>
   <tr>
     <td valign="top" width="50%">
-      <h3>🧠 <a href="https://github.com/gianlucasquarcia/LLM_functions_calling">LLM_functions_calling</a></h3>
-      <p>An autonomous agent that breaks goals into steps, calls tools, pauses for <b>human approval</b>, and resumes from checkpoints. Runs on Gemini or local Ollama.</p>
-      <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+      <h3>🔌 <a href="https://github.com/gianlucasquarcia/FastMCP_typer">FastMCP_typer</a></h3>
+      <p>A FastMCP server template with a Typer CLI, HTTP and stdio clients, and a bridge for local Ollama models.</p>
+      <img src="https://img.shields.io/badge/FastMCP-4B8BBE?style=flat-square" />
+      <img src="https://img.shields.io/badge/Typer-009688?style=flat-square" />
       <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
     </td>
     <td valign="top" width="50%">
@@ -79,6 +79,20 @@
       <img src="https://img.shields.io/badge/Spotify-1ED760?style=flat-square&logo=spotify&logoColor=white" />
       <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" />
       <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <h3>🧰 <a href="https://github.com/gianlucasquarcia/bench-kit">bench-kit</a></h3>
+      <p>A modular Bash utility to capture and replay Ubuntu software selections—including APT, Flatpak, Snap, and GNOME extensions—using plain-text manifests.</p>
+      <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" />
+      <img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" />
+    </td>
+    <td valign="top" width="50%">
+      <h3>🖐️ <a href="https://github.com/gianlucasquarcia/Gesturify">Gesturify</a></h3>
+      <p>A GNOME extension that makes your touchpad do more with three- and four-finger swipe gestures.</p>
+      <img src="https://img.shields.io/badge/GNOME-4A86CF?style=flat-square&logo=gnome&logoColor=white" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
     </td>
   </tr>
 </table>
